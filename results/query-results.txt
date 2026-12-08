@@ -1,0 +1,87 @@
+============================================================
+INVERTED INDEX PROJECT RESULTS
+============================================================
+
+TOP 30 MOST FREQUENT TERMS (by document frequency):
+--------------------------------------------------
+  1. of                   →   7621 documents
+  2. the                  →   6950 documents
+  3. to                   →   6911 documents
+  4. said                 →   6784 documents
+  5. and                  →   6761 documents
+  6. in                   →   6580 documents
+  7. a                    →   6226 documents
+  8. lt                   →   6069 documents
+  9. for                  →   5415 documents
+ 10. mln                  →   4845 documents
+ 11. it                   →   4788 documents
+ 12. dlrs                 →   4193 documents
+ 13. from                 →   4006 documents
+ 14. on                   →   3987 documents
+ 15. s                    →   3899 documents
+ 16. its                  →   3761 documents
+ 17. is                   →   3569 documents
+ 18. by                   →   3511 documents
+ 19. year                 →   3416 documents
+ 20. at                   →   3392 documents
+ 21. with                 →   3253 documents
+ 22. pct                  →   3212 documents
+ 23. inc                  →   3104 documents
+ 24. cts                  →   3068 documents
+ 25. vs                   →   2982 documents
+ 26. be                   →   2927 documents
+ 27. was                  →   2900 documents
+ 28. net                  →   2885 documents
+ 29. that                 →   2872 documents
+ 30. will                 →   2831 documents
+
+
+============================================================
+QUERY RESULTS
+============================================================
+
+Query: oil AND market
+Documents retrieved: 187
+Top 10 Doc IDs: ['test/14833', 'test/14891', 'test/14892', 'test/15063', 'test/15212', 'test/15322', 'test/15639', 'test/15875', 'test/16093', 'test/16176']
+
+----------------------------------------
+
+Query: trade AND deficit
+Documents retrieved: 247
+Top 10 Doc IDs: ['test/14832', 'test/14862', 'test/14931', 'test/15154', 'test/15246', 'test/15310', 'test/15352', 'test/15386', 'test/15442', 'test/15454']
+
+----------------------------------------
+
+Query: gold AND prices
+Documents retrieved: 37
+Top 10 Doc IDs: ['test/14852', 'test/14890', 'test/16009', 'test/16072', 'test/16589', 'test/16604', 'test/17654', 'test/17714', 'test/17966', 'test/20021']
+
+----------------------------------------
+
+Query: eco* AND growth
+Documents retrieved: 284
+Top 10 Doc IDs: ['test/14832', 'test/14862', 'test/14891', 'test/14931', 'test/14987', 'test/15063', 'test/15212', 'test/15246', 'test/15310', 'test/15364']
+
+----------------------------------------
+
+Query: dollar AND interest
+Documents retrieved: 153
+Top 10 Doc IDs: ['test/14890', 'test/14931', 'test/15212', 'test/15310', 'test/15364', 'test/15384', 'test/15410', 'test/15438', 'test/15442', 'test/15451']
+
+----------------------------------------
+
+Query: Ira* AND Oil
+Documents retrieved: 115
+Top 10 Doc IDs: ['test/14891', 'test/15230', 'test/15244', 'test/15975', 'test/16005', 'test/16366', 'test/17750', 'test/17780', 'test/17888', 'test/17925']
+
+----------------------------------------
+
+
+============================================================
+INDEX STATISTICS
+============================================================
+
+Total unique terms: 51,327
+Total documents: 10,788
+Average docs per term: 14.92
+Memory usage: 13.07 MB
